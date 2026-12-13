@@ -31,4 +31,4 @@ Alt gemmes i mappen `output/` ved siden af scriptet:
 
 ## Begrænsninger
 
-Danmarks Statistiks tal for nye lån omfatter omlægninger og kan ikke skille dem fra egentlige nye lån. Sammenhængen er en sammenhæng og ikke en kausal effekt.
+Danmarks Statistiks tal for nye lån omfatter omlægninger, og kan ikke skille dem fra egentlige nye lån. Sammenhængen er ikke en kausal effekt.
