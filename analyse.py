@@ -524,7 +524,7 @@ def lav_note(md: pd.DataFrame, kv: pd.DataFrame, resultater: list[dict]) -> None
                   f"{dk(efter['std_fejl_nw'])} fra 2022, og ændringen i hældningen er ca. "
                   f"{dk(abs(z_nw), 0)} gange større end usikkerheden på den. Konklusionen holder dermed. "),
         ("tekst", f"Noten er lavet med ét Python-script, der henter data direkte fra Danmarks Statistiks API. "
-                    f"Koden, som står til baggrund for denne note, kan finde på: {GITHUB}."),
+                    f"Koden, som står til baggrund for denne note, kan findes på: {GITHUB}."),
                   
     ]
     skriv_pdf(blokke, OUTPUT / "note.pdf")
